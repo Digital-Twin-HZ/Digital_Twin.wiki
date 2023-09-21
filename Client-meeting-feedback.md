@@ -15,6 +15,7 @@ in the future if we have enough time to do so.
 A model and analysis of the relationships between oxygen and other factors.
 
 * Notes:
+
 "The focus changes in this project from focusing on pollutants as a target to oxygen"
 Oxygen is crucial to remove the Ammonium
 Bacteria help to remove the phosphate from water.
