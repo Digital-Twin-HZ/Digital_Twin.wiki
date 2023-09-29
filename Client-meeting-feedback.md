@@ -1,9 +1,9 @@
 All the feedback and meetings will be mentioned here
 
 # Feedback
-# 21/09/2023 Objective confirmation
+## 21/09/2023 Objective confirmation
 
-## What should we as a team achieve?
+### What should we as a team achieve?
 * exploratory analysis.
 * and model that can model the chemicals.
 * oxygen is the target and others influence it as features.
@@ -12,10 +12,10 @@ All the feedback and meetings will be mentioned here
 * in the future if we have enough time to do so.
 * Or predict the length of injecting the oxygen and duration and predict which factors affect turning it on.
 
-## What do you want to see at the end of the project(Deliverable)?
+### What do you want to see at the end of the project(Deliverable)?
 A model and analysis of the relationships between oxygen and other factors.
 
-## Notes:
+### Notes:
 
 * "The focus changes in this project from focusing on pollutants as a target to oxygen"
 * Oxygen is crucial to remove the Ammonium
