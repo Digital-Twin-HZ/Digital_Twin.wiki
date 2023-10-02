@@ -7,3 +7,10 @@ Understanding the datasets, creating a data exploration report and starting to c
 * Create a skeleton for the final report
 * LO1
 * Create a report on the data
+
+# Sprint 2 Goal:
+Create a data exploration report and create the first draft for the final portfolio.
+## Main focus Sprint 2:
+* Create a data exploration report
+* Create the first draft for the final portfolio
+* Perform data cleaning
