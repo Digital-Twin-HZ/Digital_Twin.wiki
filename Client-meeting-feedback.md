@@ -28,7 +28,7 @@ A model and analysis of the relationships between oxygen and other factors.
 * focus on the precipitations because we expect the oxygen to be affected.
 
 ***
-## 05/10/2023 Demo / Feedback session
+## 05/10/2023 Demo & Feedback
 * seasonal decomposition is considerable
 * frequency can be resampled up to 1 hour
 * 1st step is trying to mirror how the twin works
