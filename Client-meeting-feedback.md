@@ -26,3 +26,17 @@ A model and analysis of the relationships between oxygen and other factors.
 * we need to have a more dynamic way of knowing how much oxygen should be injected
 * look at the outliers for instance and look at dry days at what the patterns on oxygen look like.
 * focus on the precipitations because we expect the oxygen to be affected.
+
+***
+## 05/10/2023 Demo / Feedback session
+* seasonal decomposition is considerable
+* frequency can be resampled up to 1 hour
+* 1st step is trying to mirror how the twin works
+* notable mention the relation between the oxygen and ammonium 
+* tanks are accumulatable
+* the ammonium in tanks should be lower when water is released
+* daily average for ammonia in each tank 
+* oxygen is considered as target
+* ammonium is one of the main considered triggers when it comes to blowers on/off state
+* precipitation can optionally be under consideration to be added as feature
+* + output prediction model (based on the oxygen predicted considering ammonium levels (+ pollutants))
