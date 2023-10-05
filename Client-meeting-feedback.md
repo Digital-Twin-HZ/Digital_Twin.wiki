@@ -39,4 +39,4 @@ A model and analysis of the relationships between oxygen and other factors.
 * oxygen is considered as target
 * ammonium is one of the main considered triggers when it comes to blowers on/off state
 * precipitation can optionally be under consideration to be added as feature
-* + output prediction model (based on the oxygen predicted considering ammonium levels (+ pollutants))
+* output prediction model (based on the oxygen predicted considering ammonium levels (+ pollutants))
