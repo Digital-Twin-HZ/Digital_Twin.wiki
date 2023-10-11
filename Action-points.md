@@ -1,5 +1,39 @@
 # Sanyi
 
+* **Collaboration:**
+I will ask for clarification each time from my teammates when I receive too shallow feedback during one of our Agile rituals.
+
+
+* **Role and Context:**
+At the start of the project or a new CRISP-DM cycle, I won’t assume the basics, and I will ask for clarification from the client/stakeholders until I have a clear picture of the task at hand
+
+## Research-oriented Problem-solving:
+
+* **Multiple solutions:**
+I will thoroughly research the possible alternative solutions for a problem. I will use the commonly accepted ICT research methods to execute my research. This way, I can ensure it is not shallow and properly executed so an objective comparison can be made with the solution that first came to my mind or with the one I like the most.
+
+
+* **Inquisitive attitude:**
+I will pay attention to the people who will maintain my code in the future. I will document my deliverables clearly, and, if necessary, I will also create a final report on my findings about a specific data science problem. This way, I can ensure a smooth takeover and easy maintainability.
+
+## Future-oriented Organizing:
+
+* **Conscious organization:**
+I will improve my cost awareness. I will also evaluate the costs and the expected return for different possible approaches. I will talk to stakeholders to estimate how much a particular approach would cost a company.
+
+
+* **Future embedding:**
+I will start paying attention to the design of my deliverable. For this, I will ask my client or study the company guidelines. With this approach, I want to ensure that my product is up to the company’s standards.
+
+## Personal Leadership:
+
+* **Motivation:**
+I want to differentiate between fear-based motivation and passion-based motivation. I will dig into the ‘why’-s to discover my motivation in IT and data science. I will make weekly reflections on my actions to find this out. 
+
+* **Active learning:**
+I will proactively ask for follow-up feedback based on the previously received feedback during retros. This way, I can make sure that I have an objective view of my progress. I will do this weekly so I have time to adjust before the next retro. 
+
+
 # Hao 
 
 Indicator 1.2: Goal-oriented Communication
