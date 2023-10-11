@@ -2,10 +2,10 @@
 
 # Hao 
 
-Indicator 2: Goal-oriented Communication
+Indicator 1.2: Goal-oriented Communication
 During projects I have different stakeholders which I could improve in seeking the best method. Either the one everyone can deal with or how to find the best way to communicate to each individual.
 
-Indicator 4: Open Attitude
+Indicator 1.4: Open Attitude
 During Project I want to be more open during meetings and maybe asking more questions when people comes up with idea’s which might help me to gain more insight of the project.
 
 Indicator 2.2: Multiple Solutions
