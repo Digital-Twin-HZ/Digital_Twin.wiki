@@ -61,6 +61,71 @@ Indicator 4.4: Seeking Assistance Promptly
 Establish clear communication channels within project teams for seeking help and providing support to others.
 
 # Andrew 
+## Interact Purposefully
+* **Open attitude:**
+Even though open attitude is at most importance to me, I tend to overdo
+being ‘open’, therefore, I will be trying to actively ask feedback on my communicational
+behaviour whether I am being too rude or not.
+
+* **Role & Project context:**
+Even though the idea of roles is a bit distant from my personality, I
+will try my best to keep myself to the set rules and purpose my role demands from me. In
+order to keep this, my team’s feedback will be a great indicator.
+
+## Research-oriented Problem-solving
+* **Multiple solutions:**
+To enhance my efficiency in problem-solving, I will implement a time
+management strategy that includes setting a specific time limit for brainstorming and
+evaluating multiple solutions for a given task. By doing so, I can strike a balance between
+creativity and productivity, ensuring that I allocate an appropriate amount of time to explore
+diverse ideas without overextending it. This will help me avoid the pitfall of spending
+excessive time on tasks that may not require an exhaustive range of solutions, ultimately
+allowing for timelier and more effective project completion. This will also be discussed with
+the team.
+
+* **Choices and substantiation:**
+To improve my decision-making process, I'll create a checklist of
+criteria to evaluate my choices. I'll also set a time limit for self-assessment. When the time's
+up, I'll trust my decisions and avoid being too hard on myself. Regularly reviewing and
+adjusting my checklist will help me stay critical but not overly self-critical, keeping my
+motivation and confidence intact.
+
+## Future-oriented Organizing
+* **Planning and progress:**
+I recognize the need to implement a more structured tracking
+system. This entails breaking down tasks into smaller, manageable steps with clear deadlines
+and setting periodic alarms or reminders to ensure I remain aware of my progress and
+adhere to my time management goals. By doing so, I aim to strike a better balance between
+planning and executing, ultimately enhancing my ability to manage time effectively.
+
+* **Order and prioritise:**
+I recognize the importance of seeking input and collaboration with my
+team. By relying on their perspectives and collectively identifying the most critical tasks, I
+can better organize my approach and ensure that our efforts align with our goals. This
+collaborative approach not only leverages the strengths of the team but also fosters a sense
+of shared responsibility in achieving the desired outcomes.
+
+## Personal Leadership
+* **Motivation:**
+To enhance my ability to motivate and support my teammates, I will proactively
+seek out opportunities to provide encouragement and assistance. I will make a conscious
+effort to regularly check in with team members, asking about their progress and offering
+help when needed. Additionally, I will actively listen to their concerns and ideas, creating an
+environment where everyone feels valued and empowered. By consistently demonstrating
+support and encouragement, I aim to strengthen my collaborative and leadership skills and
+foster a more cohesive and motivated team dynamic. Additionally, I will try my best to seek
+for books in the topic of motivating others
+
+* **Professional profiling:**
+While I've gained confidence and self-assuredness in professional
+profiling by shedding concerns about others' opinions, it's crucial to remain receptive to
+valuable feedback. To ensure this, I will actively seek constructive feedback from trusted
+colleagues and mentors, encouraging them to provide honest assessments of my
+representation and leadership. I will adopt a mindset that views feedback as a tool for
+growth and refinement rather than a judgment of my abilities. By maintaining this receptive
+attitude, I can strike a balance between newfound self-assuredness and continued
+professional development, ensuring that I effectively represent myself and my team while
+benefiting from valuable insights from others.
 
 # Amjad 
 
