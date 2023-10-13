@@ -35,25 +35,28 @@ I will proactively ask for follow-up feedback based on the previously received f
 
 
 # Hao 
-
+## Interact Purposefully
 Indicator 1.2: Goal-oriented Communication
 During projects I have different stakeholders which I could improve in seeking the best method. Either the one everyone can deal with or how to find the best way to communicate to each individual.
 
 Indicator 1.4: Open Attitude
 During Project I want to be more open during meetings and maybe asking more questions when people comes up with idea’s which might help me to gain more insight of the project.
 
+## Research-oriented Problem-solving
 Indicator 2.2: Multiple Solutions
 Encourage brainstorming sessions within the team when issues arise to foster collective problem-solving. For example, during agile rituals we could have a brain storming session to get more idea.
 
 Indicator 2.3: Inquisitive Attitude
 Develop strategies for prioritizing and reconciling conflicting requirements from various stakeholders. During the project there will be feedback moments which could be used to get a better understanding of what the clients want.
 
+## Future-oriented Organizing
 Indicator 3.1: Planning and Progress
 Explore tools for effective time management and resource allocation.
 
 Indicator 3.2: Order and Prioritize
 Enhance the use of prioritization techniques, possibly by exploring advanced project management methodologies.
 
+## Personal Leadership
 Indicator 4.1: Taking Initiative Towards Stakeholders
 Actively seek opportunities to engage with stakeholders and take initiative in project discussions.
 
