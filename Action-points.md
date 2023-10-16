@@ -1,3 +1,8 @@
+Amjad to Andrew and Sanyi
+Andrew to Sanyi and Hao
+Sanyi to Hao and Amjad
+Hao to Amjad and Andrew
+
 # Sanyi
 
 ## Interact Purposefully
