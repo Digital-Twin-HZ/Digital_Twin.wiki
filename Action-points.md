@@ -1,5 +1,6 @@
 # Sanyi
 
+## Interact Purposefully
 * **Collaboration:**
 I will ask for clarification each time from my teammates when I receive too shallow feedback during one of our Agile rituals.
 
