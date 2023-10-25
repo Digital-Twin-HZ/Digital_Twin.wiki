@@ -32,11 +32,21 @@ A model and analysis of the relationships between oxygen and other factors.
 * seasonal decomposition is considerable
 * frequency can be resampled up to 1 hour
 * 1st step is trying to mirror how the twin works
-* notable mention the relation between the oxygen and ammonium 
-* tanks are accumulatable
+* notable mention of the relation between oxygen and ammonium 
+* tanks are accumulative
 * the ammonium in tanks should be lower when water is released
 * daily average for ammonia in each tank 
-* oxygen is considered as target
+* oxygen is considered the target
 * ammonium is one of the main considered triggers when it comes to blowers on/off state
-* precipitation can optionally be under consideration to be added as feature
+* precipitation can optionally be under consideration to be added as a feature
 * output prediction model (based on the oxygen predicted considering ammonium levels (+ pollutants))
+
+***
+
+## 18-10-2023 | WWTP visit:
+During this visit we were introduced to the operators to see their work process in cleaning the water for different municipalities, the location of this water waste treatment plant is in Ede.
+* We were not informed about the pollutant levels in water to have standard good water (It was unknown to the operators)
+* The whole system of turning the oxygen blowers was created and built by another company, so the operators can not tell us about the triggers to turn the blowers on and off. However, they know that ammonium levels are the triggers but are still not sure to confirm it.
+* Sensors and delays:
+** From oxygen sensor to ammonium is 10-8 meters (water speed is 30 cm/s)
+** From oxygen sensor to other pollutants is 12-10 meters (water speed is 30 cm/s)
