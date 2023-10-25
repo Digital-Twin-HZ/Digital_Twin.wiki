@@ -43,10 +43,20 @@ A model and analysis of the relationships between oxygen and other factors.
 
 ***
 
-## 18-10-2023 | WWTP visit:
-During this visit we were introduced to the operators to see their work process in cleaning the water for different municipalities, the location of this water waste treatment plant is in Ede.
-* We were not informed about the pollutant levels in water to have standard good water (It was unknown to the operators)
-* The whole system of turning the oxygen blowers was created and built by another company, so the operators can not tell us about the triggers to turn the blowers on and off. However, they know that ammonium levels are the triggers but are still not sure to confirm it.
-* Sensors and delays:
-* * From oxygen sensor to ammonium is 10-8 meters (water speed is 30 cm/s)
-* * From oxygen sensor to other pollutants is 12-10 meters (water speed is 30 cm/s)
+## 18-10-2023 | WWTP Facility Visit Report:
+
+During our recent visit to the wastewater treatment plant (WWTP) located in Ede, we had the opportunity to interact with the facility's operators and gain insights into their water purification processes for various municipalities.
+
+Here are the key takeaways from our visit:
+
+**Water Quality Information Gap: **Unfortunately, the operators were unable to provide us with precise details about pollutant levels required to meet water quality standards. This information was not readily available to them.
+
+**External Control System: **The entire control system responsible for activating and deactivating the oxygen blowers was designed and installed by an external company. As a result, the WWTP operators could not provide specific details about the triggers for turning the blowers on and off. However, they were aware that ammonium levels played a crucial role as triggers, though they could not confirm this definitively.
+
+**Sensor Locations and Delays: **The distances between key sensors and their respective targets were as follows:
+
+* From the oxygen sensor to the ammonium sensor: 10-8 meters (water flow rate: 30 cm/s)
+* From the oxygen sensor to other pollutant sensors: 12-10 meters (water flow rate: 30 cm/s)
+Importantly, there were no significant delays observed between the recorded data from these sensors due to the relatively short distances involved. The short distance minimized any potential delay, ensuring accurate one-minute recordings.
+
+**Calculation Information Unavailable: **Unfortunately, we were unable to access any calculations or formulas used in the control system's design, as this information was not made available to us by the external company responsible for the system's construction. Additionally, obtaining answers or information from this external company may be a lengthy and time-consuming process.
