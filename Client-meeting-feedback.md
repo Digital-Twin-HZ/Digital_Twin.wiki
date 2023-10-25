@@ -1,4 +1,6 @@
-# All the feedback and meetings will be mentioned here
+# Feedback
+
+All the feedback and meetings will be mentioned here
 ***
 
 ## 21/09/2023 Objective confirmation
@@ -64,3 +66,5 @@ The distances between key sensors and their respective targets were as follows:
 
 __Calculation Information Unavailable:__ 
 Unfortunately, we were unable to access any calculations or formulas used in the control system's design, as this information was not made available to us by the external company responsible for the system's construction. Additionally, obtaining answers or information from this external company may be a lengthy and time-consuming process.
+
+***
