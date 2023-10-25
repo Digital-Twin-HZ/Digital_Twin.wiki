@@ -55,7 +55,7 @@ Unfortunately, the operators were unable to provide us with precise details abou
 **External Control System:** 
 The entire control system responsible for activating and deactivating the oxygen blowers was designed and installed by an external company. As a result, the WWTP operators could not provide specific details about the triggers for turning the blowers on and off. However, they were aware that ammonium levels played a crucial role as triggers, though they could not confirm this definitively.
 
-**Sensor Locations and Delays:** 
+__Sensor Locations and Delays:__ 
 The distances between key sensors and their respective targets were as follows:
 
 * From the oxygen sensor to the ammonium sensor: 10-8 meters (water flow rate: 30 cm/s)
