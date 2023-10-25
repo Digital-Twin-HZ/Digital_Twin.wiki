@@ -48,5 +48,5 @@ During this visit we were introduced to the operators to see their work process 
 * We were not informed about the pollutant levels in water to have standard good water (It was unknown to the operators)
 * The whole system of turning the oxygen blowers was created and built by another company, so the operators can not tell us about the triggers to turn the blowers on and off. However, they know that ammonium levels are the triggers but are still not sure to confirm it.
 * Sensors and delays:
-** From oxygen sensor to ammonium is 10-8 meters (water speed is 30 cm/s)
-** From oxygen sensor to other pollutants is 12-10 meters (water speed is 30 cm/s)
+* * From oxygen sensor to ammonium is 10-8 meters (water speed is 30 cm/s)
+* * From oxygen sensor to other pollutants is 12-10 meters (water speed is 30 cm/s)
