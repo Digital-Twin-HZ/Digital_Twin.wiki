@@ -49,10 +49,10 @@ During our recent visit to the wastewater treatment plant (WWTP) located in Ede,
 
 Here are the key takeaways from our visit:
 
-**Water Quality Information Gap:**
+__Water Quality Information Gap:__ 
 Unfortunately, the operators were unable to provide us with precise details about pollutant levels required to meet water quality standards. This information was not readily available to them.
 
-**External Control System:** 
+__External Control System:__ 
 The entire control system responsible for activating and deactivating the oxygen blowers was designed and installed by an external company. As a result, the WWTP operators could not provide specific details about the triggers for turning the blowers on and off. However, they were aware that ammonium levels played a crucial role as triggers, though they could not confirm this definitively.
 
 __Sensor Locations and Delays:__ 
@@ -60,7 +60,7 @@ The distances between key sensors and their respective targets were as follows:
 
 * From the oxygen sensor to the ammonium sensor: 10-8 meters (water flow rate: 30 cm/s)
 * From the oxygen sensor to other pollutant sensors: 12-10 meters (water flow rate: 30 cm/s)
-Importantly, there were no significant delays observed between the recorded data from these sensors due to the relatively short distances involved. The short distance minimized any potential delay, ensuring accurate one-minute recordings.
+* Importantly, there were no significant delays observed between the recorded data from these sensors due to the relatively short distances involved. The short distance minimized any potential delay, ensuring accurate one-minute recordings.
 
-**Calculation Information Unavailable:** 
+__Calculation Information Unavailable:__ 
 Unfortunately, we were unable to access any calculations or formulas used in the control system's design, as this information was not made available to us by the external company responsible for the system's construction. Additionally, obtaining answers or information from this external company may be a lengthy and time-consuming process.
