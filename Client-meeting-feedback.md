@@ -51,7 +51,7 @@ Here are the key takeaways from our visit:
 
 **Water Quality Information Gap: **Unfortunately, the operators were unable to provide us with precise details about pollutant levels required to meet water quality standards. This information was not readily available to them.
 
-**External Control System: **The entire control system responsible for activating and deactivating the oxygen blowers was designed and installed by an external company. As a result, the WWTP operators could not provide specific details about the triggers for turning the blowers on and off. However, they were aware that ammonium levels played a crucial role as triggers, though they could not confirm this definitively.
+**External Control System: ** The entire control system responsible for activating and deactivating the oxygen blowers was designed and installed by an external company. As a result, the WWTP operators could not provide specific details about the triggers for turning the blowers on and off. However, they were aware that ammonium levels played a crucial role as triggers, though they could not confirm this definitively.
 
 **Sensor Locations and Delays: **The distances between key sensors and their respective targets were as follows:
 
