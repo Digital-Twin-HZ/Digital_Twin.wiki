@@ -68,3 +68,14 @@ __Calculation Information Unavailable:__
 Unfortunately, we were unable to access any calculations or formulas used in the control system's design, as this information was not made available to us by the external company responsible for the system's construction. Additionally, obtaining answers or information from this external company may be a lengthy and time-consuming process.
 
 ***
+
+## 02-11-2023 | Demo & Catch-up:
+__Bente:__
+I'd be interesting in looking at the implemented deep learning architecture you've applied. So a sequential model (is usually a feed forward model) uses dense layers and I'm assuming some convolutional ones as well? It is a good start, however I'd urge you to look into recurrent architecture (using LSTM layers / GRU layers or simple recurrent layers) because recurrent architectures are specifically designed to capture time patterns well. They are designed to 'memorize' patterns whereas a sequential model does not.
+ 
+For the entire Team as I'd like to add some important deliverable requirements as your client: 
+- The presentations mentions challenges of the experts in the plant (interesting for Bron Data work package), please explain what these challenges are.
+- Data Quality: list the information and challenges you are facing right now preferably using a schematic as a guideline to visualize the WWPT, what you now know (how it works, which sensors are where, measured when) but also locate bottle necks on that map / schematic as far as you can.
+This is the schematic plan of the WWTP, I've already marked some of the sensors of interest on page 4 (unfortunately the map is in Dutch, so if the team needs help translating let Sophie or me know.)
+
+***
